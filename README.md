@@ -1,5 +1,5 @@
 # Formação Flutter Specialist - DIO (Digital Innovation One)
 
-Repository containing course materials and projects from the Flutter Specialist program at DIO
+Esse repositório contém os projetos e demais atividades desenvolvidas ao longo da formação.
 
 
