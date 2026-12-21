@@ -104,7 +104,8 @@ class _MyHomePageState extends State<MyHomePage> {
           // wireframe for each widget.
           mainAxisAlignment: .center,
           children: [
-            const Text('O botão foi pressionado esta quantidade de vezes:'),
+            const Text('O botão foi pressionado esta quantidade de vezes:',
+            style: TextStyle(color: Colors.red, fontSize: 15),),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
