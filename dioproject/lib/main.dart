@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
         //
         // This works for code too, not just values: Most code changes can be
         // tested with just a hot reload.
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.amber),
       ),
       home: const MyHomePage(title: 'Flutter Demo Home Page'),
     );
@@ -102,10 +102,10 @@ class _MyHomePageState extends State<MyHomePage> {
           // TRY THIS: Invoke "debug painting" (choose the "Toggle Debug Paint"
           // action in the IDE, or press "p" in the console), to see the
           // wireframe for each widget.
-          mainAxisAlignment: .center,
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             const Text('O botão foi pressionado esta quantidade de vezes:',
-            style: TextStyle(color: Colors.red, fontSize: 15),),
+            style: TextStyle(color: Colors.blueGrey, fontSize: 15),),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
